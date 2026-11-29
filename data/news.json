@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T14:27:21Z",
+  "updatedAt": "2026-11-29T14:29:23Z",
   "sourceCount": 4,
   "items": [
     {
       "title": "INFODATA ENERGIA",
       "url": "https://www.qualenergia.it/pro/documenti/quota-rinnovabili-4-9-21-31-pun-5-9-21-e-mwh-11309-petrolio-wti-b-6929-co2-3-9-21-e-ton-6133/",
       "source": "QualEnergia",
-      "publishedAt": "2026-11-28T05:15:00Z",
+      "publishedAt": "2026-11-29T05:15:00Z",
       "summary": "SOMMARIO Rinnovabili elettriche: dati giornalieri, settimanali, mensili Prezzo unico nazionale (PUN) ed esteri Prezzi petrolio e gas Prezzi CO2 e certificati bianchi Potenza rinnovabile elettrica Mercato fotovoltaico ed eolico globale Consu"
     },
     {
@@ -59,13 +59,6 @@
       "summary": "Albo pretorio online"
     },
     {
-      "title": "Giornale Scolastico",
-      "url": "https://www.iisvittorioveneto.edu.it/2024/06/12/giornale-scolastico/",
-      "source": "IIS Vittorio Veneto",
-      "publishedAt": "2024-06-12T16:21:45Z",
-      "summary": ""
-    },
-    {
       "title": "Il primo articolo",
       "url": "https://greenschoolvv.altervista.org/il-primo-articolo/",
       "source": "Green School IIS",
@@ -99,6 +92,13 @@
       "source": "Green School IIS",
       "publishedAt": "2024-05-13T07:02:43Z",
       "summary": "Questo è un articolo riempitivo di esempio, è qua solo per mostrare come si presenta il blog con del contenuto. Puoi eliminare questo articolo e cominciare a creare i tuoi contenuti. Nulla consequat massa quis enim. Donec pede justo, fringi"
+    },
+    {
+      "title": "Bacheca sindacale",
+      "url": "https://www.iisvittorioveneto.edu.it/2023/03/15/bacheca-sindacale/",
+      "source": "IIS Vittorio Veneto",
+      "publishedAt": "2023-03-15T09:01:37Z",
+      "summary": ""
     }
   ]
 }
